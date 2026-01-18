@@ -1,0 +1,224 @@
+{
+  "heading": "G6_Multiplying Decimals By Whole Numbers",
+  "topics": [
+    {
+        "heading": "Multiplying Decimals By Whole Numbers",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the product of 6.8 and 7?"],
+    "options": [
+      { "text": "47.6" },
+      { "text": "5.204" },
+      { "text": "0.947" },
+      { "text": "68.07" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Multiply 4.29 by 5."],
+    "options": [
+      { "text": "2.145" },
+      { "text": "21.45" },
+      { "text": "49.205" },
+      { "text": "0.854" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is the product of 0.724 and 18?"],
+    "options": [
+      { "text": "13.062" },
+      { "text": "1.3089" },
+      { "text": "13.032" },
+      { "text": "0.9869" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Multiply 8.40 by 25."],
+    "options": [
+      { "text": "210.15" },
+      { "text": "84.0" },
+      { "text": "336" },
+      { "text": "210.00" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the product of 0.903 and 42?"],
+    "options": [
+      { "text": "1.2604" },
+      { "text": "37.926" },
+      { "text": "3.7786" },
+      { "text": "79.986" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is 500 × 60?"],
+    "options": [
+      { "text": "30,000" },
+      { "text": "3,000" },
+      { "text": "300,000" },
+      { "text": "3,000,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["What is 2,500 multiplied by 40?"],
+    "options": [
+      { "text": "100,000" },
+      { "text": "120,000" },
+      { "text": "90,000" },
+      { "text": "80,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of the following calculations is incorrect?"],
+    "options": [
+      { "text": "120 × 10 = 1,200" },
+      { "text": "250 × 40 = 10,000" },
+      { "text": "600 × 80 = 4,800" },
+      { "text": "90 × 1,000 = 90,000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which calculation is incorrect?"],
+    "options": [
+      { "text": "2,000 × 50 = 10,000" },
+      { "text": "3,000 × 40 = 120,000" },
+      { "text": "1,200 × 100 = 120,000" },
+      { "text": "700 × 700 = 490,000" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which of the following is incorrect?"],
+    "options": [
+      { "text": "70 × 100 = 7,000" },
+      { "text": "800 × 10 = 80,000" },
+      { "text": "90 × 1,000 = 90,000" },
+      { "text": "1,200 × 100 = 120,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is 14 × 10?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["140"]
+  },
+  {
+    "questionNo": 12,
+    "question": ["What 15 × 100?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["1500"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["If we multiply 18 × 30, what is the result?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["540"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is 10 × 24?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["240"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["Find the product 400 × 8<br>Answer: ______"],
+    "input": [""],
+    "answer": ["3200"]
+  },
+  {
+    "questionNo": 16,
+    "question": ["f we multiply 300 × 100, what do we get?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["30000"]
+  },
+  {
+    "questionNo": 17,
+    "question": ["What is 400 × 200?<br>Answer: ______"],
+    "input": [""],
+    "answer": ["80000"]
+  },
+  {
+    "questionNo": 18,
+    "question": ["0.504 × 100 = ______.______"],
+    "input": ["",""],
+    "answer": ["50","4"]
+  },
+  {
+    "questionNo": 19,
+    "question": ["0.0037 × 1000 = ______.______"],
+    "input": ["",""],
+    "answer": ["3","7"]
+  },
+  {
+    "questionNo": 20,
+    "question": ["9.146 × 10000 = ______"],
+    "input": [""],
+    "answer": ["91460"]
+  },
+  {
+    "questionNo": 21,
+    "question": ["0.6208 × 100 = ______.______"],
+    "input": ["",""],
+    "answer": ["62","08"]
+  },
+  {
+    "questionNo": 22,
+    "question": ["0.019 × ______ = 1.9"],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 23,
+    "question": ["4.082 × ______ = 408.2"],
+    "input": [""],
+    "answer": ["100"]
+  },
+  {
+    "questionNo": 24,
+    "question": ["______.______ × 10 = 4.205"],
+    "input": ["",""],
+    "answer": ["0","4205"]
+  },
+  {
+    "questionNo": 25,
+    "question": ["0.0043 × ______ = 4.3"],
+    "input": [""],
+    "answer": ["1000"]
+  },
+  {
+    "questionNo": 26,
+    "question": ["______.______ × 100 = 0.583"],
+    "input": ["",""],
+    "answer": ["0","00583"]
+  },
+  {
+    "questionNo": 27,
+    "question": ["7.020 × 10 = ______.______"],
+    "input": ["",""],
+    "answer": ["70","2"]
+  }
+]
+
+
+      }
+  ]
+}
